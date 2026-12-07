@@ -1,0 +1,92 @@
+{
+  "realm": "loja-contagem-agil",
+  "enabled": true,
+  "sslRequired": "none",
+  "registrationAllowed": false,
+  "loginWithEmailAllowed": true,
+  "duplicateEmailsAllowed": false,
+  "roles": {
+    "realm": [
+      {
+        "name": "operator",
+        "description": "Operador de loja autorizado a consultar SKUs, registrar contagens e sincronizar lotes offline."
+      },
+      {
+        "name": "supervisor",
+        "description": "Supervisor autorizado a resolver conflitos de contagem e consultar a trilha de auditoria."
+      }
+    ]
+  },
+  "clients": [
+    {
+      "clientId": "mobile-counter-app",
+      "name": "Loja Contagem Ágil Mobile",
+      "enabled": true,
+      "publicClient": true,
+      "standardFlowEnabled": true,
+      "directAccessGrantsEnabled": true,
+      "redirectUris": [
+        "exp://*",
+        "http://localhost:8081/*",
+        "http://localhost:19006/*"
+      ],
+      "webOrigins": ["*"]
+    },
+    {
+      "clientId": "counter-api",
+      "name": "CounterApi Resource Server",
+      "enabled": true,
+      "bearerOnly": true
+    }
+  ],
+  "users": [
+    {
+      "username": "maria.operadora",
+      "enabled": true,
+      "emailVerified": true,
+      "firstName": "Maria",
+      "lastName": "Operadora",
+      "email": "maria.operadora@contagemagil.local",
+      "credentials": [
+        {
+          "type": "password",
+          "value": "operador123",
+          "temporary": false
+        }
+      ],
+      "realmRoles": ["operator"]
+    },
+    {
+      "username": "joao.operador",
+      "enabled": true,
+      "emailVerified": true,
+      "firstName": "João",
+      "lastName": "Operador",
+      "email": "joao.operador@contagemagil.local",
+      "credentials": [
+        {
+          "type": "password",
+          "value": "operador123",
+          "temporary": false
+        }
+      ],
+      "realmRoles": ["operator"]
+    },
+    {
+      "username": "carlos.supervisor",
+      "enabled": true,
+      "emailVerified": true,
+      "firstName": "Carlos",
+      "lastName": "Supervisor",
+      "email": "carlos.supervisor@contagemagil.local",
+      "credentials": [
+        {
+          "type": "password",
+          "value": "supervisor123",
+          "temporary": false
+        }
+      ],
+      "realmRoles": ["supervisor", "operator"]
+    }
+  ]
+}

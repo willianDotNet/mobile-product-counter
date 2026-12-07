@@ -1,0 +1,66 @@
+[
+  {
+    "sku": "ARZ-5KG-01",
+    "barcode": "7891000100103",
+    "name": "Arroz Branco Tipo 1 5kg",
+    "category": "Mercearia",
+    "unit": "pct",
+    "expectedQuantity": 42
+  },
+  {
+    "sku": "FEJ-1KG-02",
+    "barcode": "7891000100202",
+    "name": "Feijão Carioca 1kg",
+    "category": "Mercearia",
+    "unit": "pct",
+    "expectedQuantity": 60
+  },
+  {
+    "sku": "CAF-500G-03",
+    "barcode": "7891000100301",
+    "name": "Café Torrado e Moído 500g",
+    "category": "Bebidas Quentes",
+    "unit": "pct",
+    "expectedQuantity": 28
+  },
+  {
+    "sku": "OLE-900ML-04",
+    "barcode": "7891000100400",
+    "name": "Óleo de Soja 900ml",
+    "category": "Mercearia",
+    "unit": "un",
+    "expectedQuantity": 35
+  },
+  {
+    "sku": "LEI-1L-05",
+    "barcode": "7891000100509",
+    "name": "Leite Integral UHT 1L",
+    "category": "Laticínios",
+    "unit": "cx",
+    "expectedQuantity": 96
+  },
+  {
+    "sku": "DET-500ML-06",
+    "barcode": "7891000100608",
+    "name": "Detergente Líquido Neutro 500ml",
+    "category": "Limpeza",
+    "unit": "un",
+    "expectedQuantity": 48
+  },
+  {
+    "sku": "SAB-90G-07",
+    "barcode": "7891000100707",
+    "name": "Sabonete Hidratante 90g",
+    "category": "Higiene",
+    "unit": "un",
+    "expectedQuantity": 75
+  },
+  {
+    "sku": "REF-2L-08",
+    "barcode": "7891000100806",
+    "name": "Refrigerante Guaraná 2L",
+    "category": "Bebidas",
+    "unit": "un",
+    "expectedQuantity": 30
+  }
+]

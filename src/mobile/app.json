@@ -1,0 +1,10 @@
+{
+  "expo": {
+    "name": "Loja Contagem Ágil",
+    "slug": "loja-contagem-agil",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "platforms": ["ios", "android", "web"]
+  }
+}
